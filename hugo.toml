@@ -10,3 +10,16 @@ inline = [['\(', '\)'], ['$', '$']]
 
 [permalinks.page]
 posts = '/:slugorfilename/'
+
+
+[[params.socialIcons]]
+name = "x"
+url = "https://x.com/cwarny"
+
+[[params.socialIcons]]
+name = "linkedin"
+url = "https://www.linkedin.com/in/cedricwarny"
+
+[[params.socialIcons]]
+name = "medium"
+url = "https://cwarny.medium.com/"

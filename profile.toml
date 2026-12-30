@@ -1,0 +1,12 @@
+baseURL = 'https://cwarny.dev/'
+disableKinds = ['section', 'taxonomy', 'term', 'RSS', 'sitemap', '404']
+ignoreFiles = ['posts/']
+
+[params.profileMode]
+enabled = true
+title = "Cedric Warny"
+subtitle = "I write about math and computation, from the sum-check protocol to tensor contractions."
+
+[[params.profileMode.buttons]]
+name = "Blog"
+url = "/blog/"
