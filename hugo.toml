@@ -2,3 +2,8 @@ baseURL = 'https://cwarny.github.io/cwarny-blog/'
 locale = 'en-us'
 title = "Cedric Warny's Blog"
 theme = 'PaperMod'
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]'], ['$$', '$$']]
+inline = [['\(', '\)'], ['$', '$']]
