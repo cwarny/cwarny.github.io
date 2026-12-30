@@ -4,6 +4,8 @@ ignoreFiles = ['posts/']
 
 [params.profileMode]
 enabled = true
+imageUrl = "cedric-warny.jpg"
+imageTitle = "Cedric Warny"
 title = "Cedric Warny"
 subtitle = "I write about math and computation, from the sum-check protocol to tensor contractions."
 
