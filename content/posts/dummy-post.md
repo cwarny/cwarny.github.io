@@ -4,4 +4,4 @@ date: 2026-12-29
 draft: false
 ---
 
-This is a dummy blog post.
+Cedric loves Ana and Chimi so much.
