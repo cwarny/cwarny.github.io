@@ -1,5 +1,5 @@
 ---
-title: When bayesians change their minds about the model
+title: When Bayesians change their minds about the model
 date: 2026-08-25
 tags: [philosophy, epistemology, bayesian-reasoning]
 ---

@@ -1,5 +1,5 @@
 ---
-title: Rational fallacies and popper’s ratchet
+title: Rational fallacies and Popper’s ratchet
 date: 2025-11-27
 tags: [epistemology, critical-rationalism, libertarianism]
 ---

@@ -1,5 +1,5 @@
 ---
-title: Michael levin and the price of free computation
+title: Michael Levin and the price of free computation
 date: 2025-12-09
 tags: [cognition, emergence, philosophy]
 ---

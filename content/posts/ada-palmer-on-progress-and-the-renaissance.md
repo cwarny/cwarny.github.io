@@ -1,5 +1,5 @@
 ---
-title: Ada palmer on progress and the renaissance
+title: Ada Palmer on progress and the Renaissance
 date: 2026-03-09
 tags: [history, progress, technology]
 ---

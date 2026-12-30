@@ -1,5 +1,5 @@
 ---
-title: "Can you prove what an ai reasoned about?"
+title: "Can you prove what an AI reasoned about?"
 date: 2026-03-26
 tags: [zk, deep-learning, interpretability]
 ---

@@ -1,5 +1,5 @@
 ---
-title: The mit debate on assisted death
+title: The MIT debate on assisted death
 date: 2026-09-22
 tags: [philosophy, bioethics, libertarianism]
 ---
