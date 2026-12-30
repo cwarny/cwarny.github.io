@@ -1,4 +1,4 @@
-baseURL = 'https://cwarny.github.io/cwarny-blog/'
+baseURL = 'https://cwarny.github.io/blog/'
 locale = 'en-us'
 title = "cwarny"
 theme = 'PaperMod'
@@ -7,3 +7,6 @@ enable = true
 [markup.goldmark.extensions.passthrough.delimiters]
 block = [['\[', '\]'], ['$$', '$$']]
 inline = [['\(', '\)'], ['$', '$']]
+
+[permalinks.page]
+posts = '/:slugorfilename/'
