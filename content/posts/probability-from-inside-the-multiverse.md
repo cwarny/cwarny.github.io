@@ -1,7 +1,7 @@
 ---
 title: Probability from inside the multiverse
 date: 2026-02-27
-tags: [probability, epistemology, quantum-mechanics]
+tags: [probability, epistemology]
 ---
 
 Listening to Bruce Nielson criticizing crit rats’ anti-probability stance. He says they misunderstand Deutsch’s claim that “probability isn’t a thing” and take it too far by calling all randomness “pseudorandomness” when, in fact, quantum events splitting the universe, while deterministic from the perspective of the multiverse, are truly stochastic from the perspective of a particular universe, and as such obey the probability calculus, as per Cox’s theorem.

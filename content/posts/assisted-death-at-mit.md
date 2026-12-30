@@ -1,5 +1,5 @@
 ---
-title: The MIT debate on assisted death
+title: Pros and cons of assisted death
 date: 2026-09-22
 tags: [philosophy, bioethics, libertarianism]
 ---

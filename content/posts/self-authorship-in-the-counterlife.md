@@ -1,7 +1,7 @@
 ---
-title: Self-authorship in Philip Roth’s The Counterlife
+title: Roth’s Counterlife is the phenomenology of Kegan 5
 date: 2025-11-09
-tags: [literature, identity, personal-development]
+tags: [literature]
 ---
 
 Finished Roth’s *The Counterlife*. What a masterpiece! If I had to summarize it, I would say it’s the novel of the phenomenology of Kegan stage 5: the author as meaning maker, world maker (counterfactuals); identity as both something you forge and inherit; etc.

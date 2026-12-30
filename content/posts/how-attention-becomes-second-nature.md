@@ -1,10 +1,10 @@
 ---
-title: How attention becomes second nature
+title: Cherish the prediction errors
 date: 2026-11-16
-tags: [philosophy, psychology, personal-development]
+tags: [philosophy, psychology]
 ---
 
-I often talk about personal development but how does one change? The obvious answer is through sheer willpower or some kind of careful deliberation. Reading Meghan O’Gieblyn’s *Will and Attention* recently changed my mind on this. 
+How does one change? The obvious answer is through sheer willpower or some kind of careful deliberation. Reading Meghan O’Gieblyn’s *Will and Attention* recently changed my mind on this. 
 
 Inspired by Iris Murdoch, O’Gieblyn argues we are not in fact “radically free to take any action at any given moment”. It is common to lament—I do it all the time—at the patterns we repeat. No matter how self-aware, we often realize how little power, how little actual room for choice, we have in moments of deliberation, notwithstanding what existentialist philosophers say. This feeling of powerlessness, O’Gieblyn describes as “a strange sense of fatalism, a suspicion that the choice has already been made for us”.
 

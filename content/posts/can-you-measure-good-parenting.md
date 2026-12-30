@@ -1,7 +1,7 @@
 ---
-title: "Can you measure good parenting?"
+title: Parenting as an object of ambition
 date: 2026-08-22
-tags: [parenting, measurement]
+tags: [parenting]
 ---
 
 My wife and I were discussing parenting as an object of ambition. If it’s going to be an object of ambition, success should be made measurable, not just subjective introspection. It’s too easy to fool yourself without an objective metric: oh, my kids aren’t calling me, it must be because they are so busy pursuing their ambitious projects! Etc.

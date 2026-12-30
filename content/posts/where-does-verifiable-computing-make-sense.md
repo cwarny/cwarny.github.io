@@ -1,7 +1,7 @@
 ---
-title: "Where does verifiable computing make sense?"
+title: ZK-shaped products
 date: 2026-02-01
-tags: [zk, verifiable-computing, ai]
+tags: [zk, ai]
 ---
 
 Chatted with Patch about verifiable computing use cases—embarrassingly late in my learning journey. It turns out there aren’t that many use cases.

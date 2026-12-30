@@ -1,7 +1,7 @@
 ---
-title: "What is intellectual work for?"
+title: Our most unique and defensible cognitive resource
 date: 2026-03-15
-tags: [ai, automation, philosophy]
+tags: [ai, philosophy]
 ---
 
 David Bessis [argues](https://davidbessis.substack.com/p/letter-to-a-phd-student) that the advent of AI doesn’t fundamentally change the questions about the point of intellectual work: “the core question of value creation remains intact, and in the foreseeable future it will remain a question for humans. Why are we studying this or that? Are we happy or not with the results? What are we really trying to figure out? How will it help us make sense of the world? Your job as an intellectual is to own these questions, not to hide behind the smoke screen of technical mastery.”

@@ -1,5 +1,5 @@
 ---
-title: Ada Palmer on progress and the Renaissance
+title: The past isn't as dull as I thought
 date: 2026-03-09
 tags: [history, progress, technology]
 ---

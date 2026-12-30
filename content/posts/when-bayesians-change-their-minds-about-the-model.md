@@ -1,7 +1,7 @@
 ---
-title: When Bayesians change their minds about the model
+title: Bayesian epistemology is not Bayesian reasoning
 date: 2026-08-25
-tags: [philosophy, epistemology, bayesian-reasoning]
+tags: [philosophy, epistemology]
 ---
 
 The ever excellent Bruce Nielson argued today that Bayesian *reasoning*, properly understood, is actually Popperian, unlike Bayesian *epistemology*. The key insight is that Bayesian epistemology is model-free Bayesian reasoning, which is self-contradictory.

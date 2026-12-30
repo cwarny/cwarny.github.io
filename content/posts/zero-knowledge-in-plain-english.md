@@ -1,7 +1,7 @@
 ---
 title: Zero-knowledge in plain English
 date: 2025-11-30
-tags: [zk, verifiable-computing]
+tags: [zk]
 ---
 
 I need to learn to explain simply what zero-knowledge tech is. Here’s an attempt:

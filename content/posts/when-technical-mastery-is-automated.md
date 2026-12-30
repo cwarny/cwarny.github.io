@@ -1,7 +1,7 @@
 ---
 title: When technical mastery is automated
 date: 2026-03-30
-tags: [psychology, automation, productivity]
+tags: [psychology, ai]
 ---
 
 In the long run, the bottleneck for every job will be self-actualization, differentiation, agency, introspection, and general psychological health. Learned helplessness, hangups causing dependence on validation from others, etc., are what will hold up your productivity.

@@ -1,5 +1,5 @@
 ---
-title: Coase and the symmetry of externalities
+title: Externalities are symmetric
 date: 2026-07-12
 tags: [economics, law]
 ---

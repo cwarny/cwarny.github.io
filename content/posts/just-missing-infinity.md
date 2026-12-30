@@ -1,7 +1,7 @@
 ---
 title: Just missing infinity
 date: 2026-11-02
-tags: [philosophy, optimism, mortality]
+tags: [philosophy]
 ---
 
 By age ~14, I started experiencing existential dread. What do you mean I’m going to die? My consciousness will end, followed by a big Nothing? What the actual fuck? I can’t even process that. That’s terrifying. Why isn’t everyone curled up in a ball and crying about it all the fucking time? Hypothetical technological solutions to longevity couldn’t dissipate the angst: by then, I had become familiar with the idea that the sun would eventually engulf us, and what the fuck can you do about that? Even if we miraculously did solve that problem, the final, definitely unbeatable, boss was the heat death of the universe. It all felt so poignant to me. The fact that it wouldn’t happen for aeons was no consolation to me: already fairly theoretically-minded, I recursively worked out how I felt about it then all the way from how I would feel the day before the death of the universe. Although I didn’t have a word for it, I could feel the cold embrace of nihilism seizing me. In the innocence of youth, I had no mental defenses against it, and I didn’t have the protective shield of Faith either. Many sleepless nights ensued. 

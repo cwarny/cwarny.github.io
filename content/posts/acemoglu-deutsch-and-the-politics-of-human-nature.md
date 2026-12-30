@@ -1,5 +1,5 @@
 ---
-title: Acemoglu, Deutsch, and the politics of human nature
+title: Acemoglu would've curbed the printing press
 date: 2026-08-19
 tags: [economics, politics, philosophy]
 ---

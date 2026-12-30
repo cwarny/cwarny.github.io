@@ -1,7 +1,7 @@
 ---
 title: All plays everywhere, no sincerity
 date: 2026-10-23
-tags: [documentary, theranos]
+tags: [movie]
 ---
 
 We watched *You Can See Everything* tonight. Elizabeth and Billy claim sincerity and openness, but everything points toward hyper control: Billy shuts down lines of questioning, Elizabeth only offers empty statements or evasive answers. Instead of providing substance, she’s still trying to seduce: intimacy, the big unblinking eyes framed by raised eyebrows that try to lure you in. The signs of lying are overwhelming, obvious; just look at the way Billy averts eye contact in so many of his responses.

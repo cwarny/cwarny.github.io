@@ -1,5 +1,5 @@
 ---
-title: Bitcoin’s ossification meets crypto agility
+title: The crypto agile era
 date: 2026-12-06
 tags: [crypto, bitcoin]
 ---

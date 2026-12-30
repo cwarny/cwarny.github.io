@@ -1,7 +1,7 @@
 ---
-title: "Can algorithms create knowledge?"
+title: Is knowledge abundant or scarce?
 date: 2025-12-03
-tags: [epistemology, ai, critical-rationalism]
+tags: [epistemology, ai]
 ---
 
 Bruce points out a problem with Deutsch’s “twin sources” hypothesis (knowledge creation either comes from a universal explainer or from Darwinian biological evolution). What about algorithms, including machine learning algorithms? Surely AlphaGo created a new style of Go. Surely an algorithm that teaches a robot how to walk in the world is solving some kind of problem. Aren’t these clear examples of knowledge? Deutsch aficionados would retort that “the knowledge is in the programmer of those algorithms” in a rather handwavy fashion. Another common distinction they make is between inspiration and perspiration and they would say that algorithms are just “perspiration”. But again that’s a bit vague.

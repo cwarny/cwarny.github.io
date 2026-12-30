@@ -1,7 +1,7 @@
 ---
-title: From the Semantic Web to neuralese
+title: Wrong paths
 date: 2026-11-27
-tags: [deep-learning, nlp]
+tags: [ai]
 ---
 
 Looking back at the days before the deep learning revolution, it’s funny to think of some of the paths I went down on and that turned out to be dead ends. I used to be excited about the semantic web, ontology, RDF, OWL, Protégé, etc. In 2013, I spent months taking an online class on probabilistic context-free grammars (PCFGs) by Michael Collins at Columbia. All that has essentially been rendered useless by LLMs.

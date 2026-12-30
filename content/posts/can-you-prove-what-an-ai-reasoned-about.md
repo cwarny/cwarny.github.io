@@ -1,7 +1,7 @@
 ---
-title: "Can you prove what an AI reasoned about?"
+title: Proof of reasoning
 date: 2026-03-26
-tags: [zk, deep-learning, interpretability]
+tags: [zk, ai]
 ---
 
 A friend asked me what I think about “proof of reasoning”—zk proof that an AI really reasoned about what it said it reasoned about. I told him it’s unclear to me how proof of execution could be leveraged here. Since you can’t trust the chain-of-thought on the scratchpad, you would need to produce a proof that the right neurons fired in the right pattern, which requires knowledge of the meaning of all possible neural circuits, which seems intractable.

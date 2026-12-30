@@ -1,7 +1,7 @@
 ---
 title: The cost of saving a theory
 date: 2026-05-21
-tags: [philosophy, epistemology, memetics]
+tags: [philosophy, epistemology]
 ---
 
 Ray Scott Percival, in *The Myth of The Closed Mind*, argues that ad hoc saves of a theory reduce that theory’s memetic adaptation. Immunizing stratagems lace theories with baggage that make them less adaptive.

@@ -1,7 +1,7 @@
 ---
 title: When “hard to vary” is easy to vary
 date: 2026-04-29
-tags: [philosophy, epistemology, critical-rationalism]
+tags: [philosophy, epistemology]
 ---
 
 Bruce Nielson, over the course of many podcasts, has been steadily and brilliantly building an indictment of Deutsch.

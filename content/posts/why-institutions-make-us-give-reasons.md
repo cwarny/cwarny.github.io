@@ -1,7 +1,7 @@
 ---
-title: Why institutions make us give reasons
+title: On decisionalism
 date: 2026-09-23
-tags: [philosophy, epistemology, agi]
+tags: [philosophy, epistemology]
 ---
 
 Bruce Nielson argues that intuitionism (gut feeling as a source of opinions and theories), often lamented as a bug in our nature, is a resource-saving adaptation that is actually necessary for AGI, as demonstrated by the patient in Damasio’s book who was rendered dysfunctional by impaired emoting while retaining intact reasoning. Intuitionism is as commonplace amongst our scientific heroes as it is amongst the larger public.

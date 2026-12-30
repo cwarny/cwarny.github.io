@@ -1,7 +1,7 @@
 ---
-title: "What can population statistics tell a court?"
+title: Put up or shut up
 date: 2026-12-23
-tags: [probability, law, critical-rationalism]
+tags: [probability, law, epistemology]
 ---
 
 A British doctor whose negligence cost a patient 17pp of chance of survival from 42 to 25% was deemed not guilty on grounds that the most likely outcome in the first place was death.
