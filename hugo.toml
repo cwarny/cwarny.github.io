@@ -1,6 +1,6 @@
 baseURL = 'https://cwarny.github.io/cwarny-blog/'
 locale = 'en-us'
-title = "Cedric Warny's Blog"
+title = "cwarny"
 theme = 'PaperMod'
 [markup.goldmark.extensions.passthrough]
 enable = true
