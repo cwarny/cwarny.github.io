@@ -1,0 +1,12 @@
+baseURL = 'https://cwarny.dev/blog/'
+locale = 'en-us'
+title = "cwarny"
+theme = 'PaperMod'
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['\[', '\]'], ['$$', '$$']]
+inline = [['\(', '\)'], ['$', '$']]
+
+[permalinks.page]
+posts = '/:slugorfilename/'
