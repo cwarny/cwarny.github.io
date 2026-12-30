@@ -1,5 +1,5 @@
 ---
-title: How Attention Becomes Second Nature
+title: How attention becomes second nature
 date: 2026-11-16
 tags: [philosophy, psychology, personal-development]
 ---

@@ -1,5 +1,5 @@
 ---
-title: All Plays Everywhere, No Sincerity
+title: All plays everywhere, no sincerity
 date: 2026-10-23
 tags: [documentary, theranos]
 ---

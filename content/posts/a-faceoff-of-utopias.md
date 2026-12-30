@@ -1,5 +1,5 @@
 ---
-title: A Faceoff of Utopias
+title: A faceoff of utopias
 date: 2026-03-10
 tags: [philosophy, optimism, politics]
 ---

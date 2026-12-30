@@ -1,5 +1,5 @@
 ---
-title: The g Factor, Transfer, and Selection
+title: The g factor, transfer, and selection
 date: 2026-09-17
 tags: [psychology, education, intelligence]
 ---

@@ -1,5 +1,5 @@
 ---
-title: Just Missing Infinity
+title: Just missing infinity
 date: 2026-11-02
 tags: [philosophy, optimism, mortality]
 ---

@@ -1,5 +1,5 @@
 ---
-title: When “Hard to Vary” Is Easy to Vary
+title: When “hard to vary” is easy to vary
 date: 2026-04-29
 tags: [philosophy, epistemology, critical-rationalism]
 ---

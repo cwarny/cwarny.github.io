@@ -1,5 +1,5 @@
 ---
-title: Intellectual Lift and the Burden of Explanation
+title: Intellectual lift and the burden of explanation
 date: 2026-07-12
 tags: [philosophy, epistemology]
 ---

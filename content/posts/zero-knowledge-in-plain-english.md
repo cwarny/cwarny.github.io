@@ -1,5 +1,5 @@
 ---
-title: Zero-Knowledge in Plain English
+title: Zero-knowledge in plain english
 date: 2025-11-30
 tags: [zk, verifiable-computing]
 ---

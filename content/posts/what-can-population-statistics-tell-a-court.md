@@ -1,5 +1,5 @@
 ---
-title: "What Can Population Statistics Tell a Court?"
+title: "What can population statistics tell a court?"
 date: 2026-12-23
 tags: [probability, law, critical-rationalism]
 ---

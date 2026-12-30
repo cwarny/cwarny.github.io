@@ -1,5 +1,5 @@
 ---
-title: The Cost of Saving a Theory
+title: The cost of saving a theory
 date: 2026-05-21
 tags: [philosophy, epistemology, memetics]
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Can You Measure Good Parenting?"
+title: "Can you measure good parenting?"
 date: 2026-08-22
 tags: [parenting, measurement]
 ---

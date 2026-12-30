@@ -1,5 +1,5 @@
 ---
-title: "Can Algorithms Create Knowledge?"
+title: "Can algorithms create knowledge?"
 date: 2025-12-03
 tags: [epistemology, ai, critical-rationalism]
 ---

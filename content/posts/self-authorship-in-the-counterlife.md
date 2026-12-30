@@ -1,5 +1,5 @@
 ---
-title: Self-Authorship in Philip Roth’s The Counterlife
+title: Self-authorship in philip roth’s the counterlife
 date: 2025-11-09
 tags: [literature, identity, personal-development]
 ---

@@ -1,5 +1,5 @@
 ---
-title: Cognitive Play and the Leap to Creativity
+title: Cognitive play and the leap to creativity
 date: 2025-07-06
 tags: [creativity, cognition, machine-learning]
 ---

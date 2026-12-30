@@ -1,5 +1,5 @@
 ---
-title: When Technical Mastery Is Automated
+title: When technical mastery is automated
 date: 2026-03-30
 tags: [psychology, automation, productivity]
 ---

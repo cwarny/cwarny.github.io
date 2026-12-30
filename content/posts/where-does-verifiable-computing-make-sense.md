@@ -1,5 +1,5 @@
 ---
-title: "Where Does Verifiable Computing Make Sense?"
+title: "Where does verifiable computing make sense?"
 date: 2026-02-01
 tags: [zk, verifiable-computing, ai]
 ---

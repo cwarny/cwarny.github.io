@@ -1,5 +1,5 @@
 ---
-title: Coase and the Symmetry of Externalities
+title: Coase and the symmetry of externalities
 date: 2026-07-12
 tags: [economics, law]
 ---

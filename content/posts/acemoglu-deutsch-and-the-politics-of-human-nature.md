@@ -1,5 +1,5 @@
 ---
-title: Acemoglu, Deutsch, and the Politics of Human Nature
+title: Acemoglu, deutsch, and the politics of human nature
 date: 2026-08-19
 tags: [economics, politics, philosophy]
 ---

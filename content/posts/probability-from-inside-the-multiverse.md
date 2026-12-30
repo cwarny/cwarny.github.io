@@ -1,5 +1,5 @@
 ---
-title: Probability from Inside the Multiverse
+title: Probability from inside the multiverse
 date: 2026-02-27
 tags: [probability, epistemology, quantum-mechanics]
 ---

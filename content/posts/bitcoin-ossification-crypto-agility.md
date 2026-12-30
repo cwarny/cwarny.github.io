@@ -1,5 +1,5 @@
 ---
-title: Bitcoin’s Ossification Meets Crypto Agility
+title: Bitcoin’s ossification meets crypto agility
 date: 2026-12-06
 tags: [crypto, bitcoin]
 ---

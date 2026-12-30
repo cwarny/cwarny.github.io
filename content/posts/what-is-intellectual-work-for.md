@@ -1,5 +1,5 @@
 ---
-title: "What Is Intellectual Work For?"
+title: "What is intellectual work for?"
 date: 2026-03-15
 tags: [ai, automation, philosophy]
 ---

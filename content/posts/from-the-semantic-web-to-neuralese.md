@@ -1,5 +1,5 @@
 ---
-title: From the Semantic Web to Neuralese
+title: From the semantic web to neuralese
 date: 2026-11-27
 tags: [deep-learning, nlp]
 ---

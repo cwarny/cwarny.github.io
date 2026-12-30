@@ -1,5 +1,5 @@
 ---
-title: Four Ideas I Want to Pass On
+title: Four ideas i want to pass on
 date: 2026-02-14
 tags: [philosophy, progress, technology]
 ---
