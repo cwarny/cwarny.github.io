@@ -1,13 +1,13 @@
 baseURL = 'https://cwarny.dev/'
 disableKinds = ['section', 'taxonomy', 'term', 'RSS', 'sitemap', '404']
-ignoreFiles = ['posts/']
+contentDir = 'profile-content'
 
 [params.profileMode]
 enabled = true
 imageUrl = "cedric-warny.jpg"
 imageTitle = "Cedric Warny"
 title = "Cedric Warny"
-subtitle = "I write about math and computation, from the sum-check protocol to tensor contractions."
+subtitle = "machine learning engineer, here to find fellow **[friendly](https://visakanv.gumroad.com/l/FANbook) [ambitious](https://etiennefd.substack.com/p/the-secret-of-happiness-is-that-there?s=w) [nerds](https://twitter.com/ErinWestgate/status/1415448640588599297)**"
 
 [[params.profileMode.buttons]]
 name = "Blog"
