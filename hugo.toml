@@ -1,4 +1,4 @@
-baseURL = 'https://cwarny.github.io/blog/'
+baseURL = 'https://cwarny.dev/blog/'
 locale = 'en-us'
 title = "cwarny"
 theme = 'PaperMod'
