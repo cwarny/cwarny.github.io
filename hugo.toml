@@ -30,6 +30,11 @@ url = "blog/"
 weight = 10
 
 [[menus.main]]
+name = "Archive"
+url = "blog/archive/"
+weight = 15
+
+[[menus.main]]
 name = "Tags"
 url = "blog/tags/"
 weight = 20
