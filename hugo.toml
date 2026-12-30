@@ -1,4 +1,4 @@
 baseURL = 'https://cwarny.github.io/cwarny-blog/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = "Cedric Warny's Blog"
 theme = 'beautifulhugo'
