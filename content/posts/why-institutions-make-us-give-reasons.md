@@ -1,6 +1,6 @@
 ---
 title: Why Institutions Make Us Give Reasons
-date: 2026-09-22
+date: 2026-09-23
 tags: [philosophy, epistemology, agi]
 ---
 
