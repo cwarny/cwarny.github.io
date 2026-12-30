@@ -23,16 +23,27 @@ Is this all just another way of fooling myself though? Is this still coping, alb
 I likely won’t live through this infinity though, likely just missing it, and I guess it does affect meaning. This reminds me of the poem [Avenir](https://www.babelmatrix.org/works/fr/Michaux%2C_Henri-1899/Avenir) by Henri Michaux, who is speaking to people of future centuries:
 
 > Jamais, jamais, non JAMAIS, vous aurez beau faire, jamais ne saurez quelle misérable banlieue c’était que la Terre. 
+> 
 > Comme nous étions misérables et affamés de plus Grand.
+> 
 > Nous sentions la prison partout, je vous le jure. 
+> 
 > [...] 
+> 
 > On se mystifiait comme on pouvait, ce n’était pas drôle en 1937, quoiqu’il ne s’y passât rien, rien que la misère et la guerre.
+> 
 > On se sentait là, cloué dans ce siècle,
+> 
 > Et qui irait jusqu’au bout? Pas beaucoup, pas moi…
+> 
 > On sentait la délivrance poindre, au loin, au loin, pour vous.
+> 
 > On pleurait en songeant à vous,
+> 
 > nous étions quelques-uns.
+> 
 > Dans les larmes nous voyions l’immense escalier des siècles et vous au bout, nous en bas,
+> 
 > et on vous enviait oh! Comme on vous enviait et on vous haïssait, il ne faudrait pas croire, on vous haïssait aussi, on vous haïssait…
 
 When he speaks of “deliverance”, I always took it to mean the conquest of death, be it individual death or ultimate Heat Death. And I could so relate to his sadness, his envy, his jealousy, even his hate for those who will make it on time for the Rapture, while he wouldn’t make it past the miserable 20th century, pushed off the “immense staircase of centuries”. And in a world of exponential progress, any epoch is quaint relative to future epochs; its relevance or interestingness fades fast. The thoughts of most men of, say, the 18th century, are already mostly uninteresting, or—more precisely—irrelevant, to me. And this obsolescence will only accelerate. If you don’t make the Rapture, what is the point? Even armed with the Principle of Optimism, this feeling still brings a lump to my throat. Perhaps my children will make it, or my grandchildren, or… but not *me*.
