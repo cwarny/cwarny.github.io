@@ -34,13 +34,13 @@ url = "blog/"
 weight = 10
 
 [[menus.main]]
-name = "Archive"
-url = "blog/archive/"
+name = "Projects"
+url = "projects/"
 weight = 15
 
 [[menus.main]]
-name = "Tags"
-url = "blog/tags/"
+name = "Archive"
+url = "blog/archive/"
 weight = 20
 
 [[menus.main]]

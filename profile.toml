@@ -7,8 +7,12 @@ enabled = true
 imageUrl = "cedric-warny.jpg"
 imageTitle = "Cedric Warny"
 title = "Cedric Warny"
-subtitle = "Hi there 👋 I'm a machine learning engineer, here to find fellow [friendly](https://visakanv.gumroad.com/l/FANbook) [ambitious](https://etiennefd.substack.com/p/the-secret-of-happiness-is-that-there?s=w) [nerds](https://twitter.com/ErinWestgate/status/1415448640588599297). I'm interested in governance tech for the 21st century (see [my most thorough post](https://cwarny.medium.com/governance-revolution-3012ff090d8e) on that). You can find some of my writing on [Medium](https://cwarny.medium.com) or on [this blog](/blog/). Working on adding a projects page about my past and ongoing projects."
+subtitle = "machine learning and governance tech"
 
 [[params.profileMode.buttons]]
 name = "Blog"
 url = "/blog/"
+
+[[params.profileMode.buttons]]
+name = "Projects"
+url = "/projects/"

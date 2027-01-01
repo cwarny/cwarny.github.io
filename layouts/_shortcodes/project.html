@@ -1,0 +1,14 @@
+<article class="project">
+    <header>
+        <h3>
+            {{- if .Get 3 -}}
+                <a href="{{ .Get 3 }}">{{ .Get 0 }} <span aria-hidden="true">↗</span></a>
+            {{- else -}}
+                {{ .Get 0 }}
+            {{- end -}}
+        </h3>
+        <span class="project-role">{{ .Get 1 }}</span>
+        <span class="project-date">{{ .Get 2 }}</span>
+    </header>
+    <p>{{ .Inner | strings.TrimSpace | markdownify }}</p>
+</article>
