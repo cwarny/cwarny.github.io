@@ -51,10 +51,10 @@ jobs:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
         run: |
-          hugo --minify --config hugo.toml,profile.toml
-          hugo \
-            --minify \
-            --destination public/blog
+          hugo --minify
+          # Keep the old feed and sitemap URLs working for existing subscribers and crawlers.
+          cp public/blog/index.xml public/blog/posts/index.xml
+          cp public/sitemap.xml public/blog/sitemap.xml
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -1,4 +1,4 @@
-baseURL = 'https://cwarny.dev/blog/'
+baseURL = 'https://cwarny.dev/'
 locale = 'en-us'
 title = "cwarny"
 theme = 'PaperMod'
@@ -12,8 +12,16 @@ enable = true
 block = [['\[', '\]'], ['$$', '$$']]
 inline = [['\(', '\)'], ['$', '$']]
 
-[permalinks.page]
-posts = '/:slugorfilename/'
+[params]
+mainSections = ['blog']
+
+[permalinks.taxonomy]
+tags = '/blog/tags/'
+categories = '/blog/categories/'
+
+[permalinks.term]
+tags = '/blog/tags/:slug/'
+categories = '/blog/categories/:slug/'
 
 
 [[params.socialIcons]]
@@ -47,3 +55,18 @@ weight = 20
 name = "About"
 url = "about/"
 weight = 30
+
+[params.profileMode]
+enabled = true
+imageUrl = "cedric-warny.jpg"
+imageTitle = "Cedric Warny"
+title = "Cedric Warny"
+subtitle = "machine learning and governance tech"
+
+[[params.profileMode.buttons]]
+name = "Blog"
+url = "/blog/"
+
+[[params.profileMode.buttons]]
+name = "Projects"
+url = "/projects/"
